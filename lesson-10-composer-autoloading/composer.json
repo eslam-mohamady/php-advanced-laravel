@@ -1,0 +1,14 @@
+{
+    "name": "course/autoloading-demo",
+    "description": "مثال الدرس العاشر: خريطة autoload بتاعتك",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    }
+}
